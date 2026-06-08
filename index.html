@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Fashion</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+}
+
+header{
+    background:#000;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:white;
+}
+
+.hero h1{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:black;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.products{
+    padding:40px;
+}
+
+.products h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.product-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:250px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+}
+
+.card p{
+    padding:0 10px 10px;
+}
+
+.card button{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:black;
+    color:white;
+    cursor:pointer;
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Nova Fashion</div>
+
+    <nav>
+        <a href="#">الرئيسية</a>
+        <a href="#">المنتجات</a>
+        <a href="#">العروض</a>
+        <a href="#">السلة</a>
+        <a href="#">تواصل معنا</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Nova Fashion</h1>
+    <p>أناقتك تبدأ من هنا</p>
+    <a href="#" class="btn">تسوق الآن</a>
+</section>
+
+<section class="products">
+    <h2>أحدث المنتجات</h2>
+
+    <div class="product-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600" alt="">
+            <h3>تيشيرت عصري</h3>
+            <p>15 دينار</p>
+            <button>إضافة للسلة</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600" alt="">
+            <h3>فستان أنيق</h3>
+            <p>25 دينار</p>
+            <button>إضافة للسلة</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600" alt="">
+            <h3>حقيبة نسائية</h3>
+            <p>18 دينار</p>
+            <button>إضافة للسلة</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Nova Fashion - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
